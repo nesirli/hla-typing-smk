@@ -12,6 +12,10 @@ include: "rules/typing.smk"
 rule all:
     default_target: True
     input:
-        expand("results/typing/{sample}/optitype.tsv", sample=SAMPLES),
+        "resources/hla/hla_gen.fasta",
+        "resources/hla/hla_gen.1.bt2",
+        # temporary: remove once fastp takes the FASTQs as input
+        expand("{dir}/{sample}_R{read}.fastq.gz", dir=config["fastq_dir"], sample=SAMPLES, read=[1, 2]),
+        # expand("results/typing/{sample}/optitype.tsv", sample=SAMPLES),
         # expand("results/pgx/{sample}_flags.tsv", sample=SAMPLES),
         # "results/benchmark/accuracy.tsv",

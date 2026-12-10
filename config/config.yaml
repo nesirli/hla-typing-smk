@@ -1,3 +1,16 @@
 samples: config/samples.test.tsv
 fastq_dir: data/fastq
 truth: data/truth/20140702_hla_diversity.txt
+imgt_release: "3.66.0"   # IPD-IMGT/HLA release
+
+# Raw exome FASTQs on ENA (one paired-end run per sample)
+fastq:
+  NA06985:
+    run: SRR709972
+    md5: [f3464746123d511aa8ccb42152a13d13, ffcfed49a6fa819ecf1185d93d6bc03e]
+  NA07037:
+    run: ERR034542
+    md5: [9e651985f9ce80b3d4dde1db83b14faf, 55f0ba0d63178aaa21c6304d4b09929b]
+  NA18547:
+    run: ERR031957
+    md5: [a252c89fd0e6081e104f4ecce6d6d9a1, 58d61484583536efcd2e3bfaee842bd7]
