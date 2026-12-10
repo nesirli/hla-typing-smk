@@ -1,0 +1,67 @@
+[workspace]
+name        = "hla-typing-smk"
+version     = "0.1.0"
+description = "HLA class I and II typing from WGS/WES, with inter-tool concordance and CPIC pharmacogenomic risk-allele flagging."
+channels    = ["conda-forge", "bioconda"]
+platforms   = ["linux-64", "osx-arm64"]
+
+# ------------------------------------------------------------------------------
+# Default environment: Snakemake, read QC and HLA filtering & Python
+# (bowtie2 is also what the manually installed HLA-HD uses)
+# ------------------------------------------------------------------------------
+[dependencies]
+python    = ">=3.11,<3.13"
+snakemake = ">=8.14.0"
+fastp     = ">=0.23.4"
+samtools  = ">=1.20"
+htslib    = ">=1.20"
+bowtie2   = ">=2.5"
+pandas    = ">=2.2"
+pigz      = ">=2.8"
+wget      = ">=1.21"
+
+# ------------------------------------------------------------------------------
+# Feature: OptiType class I typer and its ILP solver (coin-or CBC)
+# ------------------------------------------------------------------------------
+[feature.optitype.dependencies]
+optitype = ">=1.5"
+coincbc  = "*"
+samtools = ">=1.15"
+
+# ------------------------------------------------------------------------------
+# Feature: Quarto report
+# ------------------------------------------------------------------------------
+[feature.report.dependencies]
+quarto      = ">=1.5"
+r-base      = ">=4.3"
+r-tidyverse = ">=2.0"
+r-knitr     = ">=1.45"
+r-rmarkdown = ">=2.25"
+
+# ------------------------------------------------------------------------------
+# Feature: Linting and tests
+# ------------------------------------------------------------------------------
+[feature.dev.dependencies]
+pytest     = ">=8.0"
+ruff       = ">=0.5"
+snakefmt   = ">=0.10"
+pre-commit = ">=3.7"
+
+# ------------------------------------------------------------------------------
+# Environment definitions
+# ------------------------------------------------------------------------------
+[environments]
+default  = { solve-group = "default" }
+optitype = { features = ["optitype"], no-default-feature = true }
+report   = { features = ["report"], no-default-feature = true }
+dev      = { features = ["dev"], solve-group = "default" }
+
+# ------------------------------------------------------------------------------
+# Task shortcuts
+# ------------------------------------------------------------------------------
+[tasks]
+dry-run   = "snakemake --profile profiles/ci -n"
+test      = "snakemake --profile profiles/test --cores all"
+ci        = "snakemake --profile profiles/ci --cores all"
+validate  = "snakemake --profile profiles/validate --cores all"
+lint      = "snakemake --lint"
