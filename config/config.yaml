@@ -1,0 +1,3 @@
+samples: config/samples.test.tsv
+fastq_dir: data/fastq
+truth: data/truth/20140702_hla_diversity.txt

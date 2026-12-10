@@ -1,0 +1,2 @@
+samples: config/samples.ci.tsv
+fastq_dir: data/ci

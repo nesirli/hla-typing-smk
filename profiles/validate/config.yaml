@@ -1,0 +1,9 @@
+configfile: config/validate.yaml
+printshellcmds: true
+show-failed-logs: true
+rerun-incomplete: true
+keep-going: true
+default-resources:
+  - mem_mb=4000
+resources:
+  - mem_mb=16000
