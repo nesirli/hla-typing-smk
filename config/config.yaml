@@ -4,6 +4,10 @@ truth: data/truth/20140702_hla_diversity.txt
 imgt_release: "3.66.0"   # IPD-IMGT/HLA release
 optitype:
   solver: cbc
+pgx:
+  annotations: data/clinpgx/hla_summary_annotations.tsv
+  # ClinPGx export, 2026-12-14
+  levels: ["1A"]
 
 # Raw exome FASTQs on ENA (one paired-end run per sample)
 fastq:

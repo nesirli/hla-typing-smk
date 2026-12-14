@@ -5,9 +5,9 @@ include: "rules/common.smk"
 include: "rules/resources.smk"
 include: "rules/preprocess.smk"
 include: "rules/typing.smk"
+include: "rules/pgx_flags.smk"
 
 
-# include: "rules/pgx_flags.smk"
 # include: "rules/benchmark.smk"
 # include: "rules/concordance.smk"
 # include: "rules/report.smk"
@@ -30,5 +30,5 @@ rule all:
             "results/hla_reads/{sample}_R{read}.fastq.gz", sample=SAMPLES, read=[1, 2]
         ),
         expand("results/typing/{sample}/optitype_result.tsv", sample=SAMPLES),
-        # expand("results/pgx/{sample}_flags.tsv", sample=SAMPLES),
+        expand("results/pgx/{sample}_flags.tsv", sample=SAMPLES),
         # "results/benchmark/accuracy.tsv",
