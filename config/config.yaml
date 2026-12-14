@@ -2,6 +2,8 @@ samples: config/samples.test.tsv
 fastq_dir: data/fastq
 truth: data/truth/20140702_hla_diversity.txt
 imgt_release: "3.66.0"   # IPD-IMGT/HLA release
+optitype:
+  solver: cbc
 
 # Raw exome FASTQs on ENA (one paired-end run per sample)
 fastq:
