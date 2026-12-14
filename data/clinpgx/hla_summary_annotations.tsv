@@ -1,0 +1,106 @@
+ID	Level	Variant	Gene	Drugs	Phenotype Categories	Phenotype	Pediatric
+1183701224	1A	HLA-A*31:01	HLA-A	carbamazepine	Toxicity	Drug Hypersensitivity; Drug Reaction with Eosinophilia and Systemic Symptoms; Maculopapular Exanthema; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	true
+1183701210	2B	HLA-A*33:03	HLA-A	allopurinol	Toxicity	Drug Hypersensitivity; Stevens-Johnson Syndrome	false
+1449713004	3	HLA-A*11:01	HLA-A	levetiracetam	Toxicity	adverse events; Epilepsy	false
+1449170055	3	HLA-A*02:07	HLA-A	lamotrigine	Toxicity	Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome	false
+1448525745	3	HLA-A*11:01	HLA-A	carbamazepine	Toxicity	Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449170060	3	HLA-A*33:03	HLA-A	lamotrigine	Toxicity	Maculopapular Exanthema	false
+1451184626	3	HLA-A*31:01	HLA-A	oxcarbazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms	true
+1185012209	3	HLA-A*24:02	HLA-A	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1450935050	3	HLA-A*32:01	HLA-A	vancomycin	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms	false
+1184747247	3	HLA-A*02:01	HLA-A	allopurinol	Toxicity	Severe Cutaneous Adverse Reactions	false
+1449752831	3	HLA-A*24:02	HLA-A	dapsone	Toxicity	Drug Hypersensitivity	false
+1449566334	3	HLA-A*24:02	HLA-A	phenytoin	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	true
+1183701206	3	HLA-A*02:07	HLA-A	zonisamide	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1444666938	4	HLA-A*02:01	HLA-A	carbamazepine	Toxicity	Drug Hypersensitivity; Drug Reaction with Eosinophilia and Systemic Symptoms; Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+981419263	1A	HLA-B*15:02; HLA-B*15:11	HLA-B	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	true
+981419260	1A	HLA-B*58:01	HLA-B	allopurinol	Toxicity	Drug Hypersensitivity; Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	true
+981419257	1A	HLA-B*57:01	HLA-B	abacavir	Toxicity	Drug Hypersensitivity; HIV infectious disease	false
+1184996903	1A	HLA-B*15:02	HLA-B	oxcarbazepine	Toxicity	Stevens-Johnson Syndrome	true
+1184996860	1A	HLA-B*57:01	HLA-B	flucloxacillin	Toxicity	Drug-induced liver injury	false
+1447676595	1A	HLA-B*15:02	HLA-B	lamotrigine	Toxicity	Epilepsy; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+981419266	1A	HLA-B*15:02	HLA-B	phenytoin	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	true
+1183681792	2A	HLA-B*13:01	HLA-B	dapsone	Toxicity	Drug Hypersensitivity; Drug Reaction with Eosinophilia and Systemic Symptoms; Leprosy; Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome	false
+1451704000	2A	HLA-B*13:01; HLA-B*15:02; HLA-B*38:02	HLA-B	sulfamethoxazole / trimethoprim	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1183693378	2A	HLA-B*40:01	HLA-B	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997207	2A	HLA-B*59:01	HLA-B	methazolamide	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1451809140	2A	HLA-B*15:02	HLA-B	antiepileptics	Toxicity	Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997025	3	HLA-B*27:09	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1184996897	3	HLA-B*13:02	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1444713245	3	HLA-B*44:03	HLA-B	ticlopidine	Toxicity		false
+1447521350	3	HLA-B*38:02	HLA-B	carbimazole; methimazole	Toxicity	Graves Disease	false
+1449156066	3	HLA-B*13:02	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1451415680	3	HLA-B*39:01	HLA-B	Antithyroid Preparations	Toxicity	Agranulocytosis; Graves Disease	false
+1185012258	3	HLA-B*18:01	HLA-B	amoxicillin; clavulanate	Toxicity		false
+1449156071	3	HLA-B*38:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997034	3	HLA-B*35:01	HLA-B	nevirapine	Toxicity	Drug Hypersensitivity	false
+1451397900	3	HLA-B*38:02	HLA-B	propylthiouracil	Toxicity	Agranulocytosis; Graves Disease	false
+1451350801	3	HLA-B*55:01	HLA-B	penicillin g; penicillin v	Toxicity	Drug Hypersensitivity	false
+1184997043	3	HLA-B*35:05	HLA-B	nevirapine	Toxicity	Exanthema	false
+1449155828	3	HLA-B*39:10	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156084	3	HLA-B*39:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1448426944	3	HLA-B*15:01	HLA-B	interferon beta-1a	Efficacy	Multiple Sclerosis	false
+1449155833	3	HLA-B*51:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156089	3	HLA-B*39:05	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1451702428	3	HLA-B*07:02	HLA-B	sulfamethoxazole / trimethoprim	Toxicity	Respiratory Insufficiency	true
+1449155838	3	HLA-B*51:02	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156094	3	HLA-B*39:06	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997120	3	HLA-B*56:02	HLA-B	phenytoin	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156162	3	HLA-B*52:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1296598634	3	HLA-B*39:01	HLA-B	sulfasalazine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms	false
+1449156167	3	HLA-B*35:10	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1444708021	3	HLA-B*46:01	HLA-B	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184654135	3	HLA-B*48:01	HLA-B	allopurinol	Toxicity	Drug Hypersensitivity	false
+1451410860	3	HLA-B*08:01; HLA-B*39:01	HLA-B	infliximab	Toxicity	Drug-induced liver injury	false
+1184997007	3	HLA-B*15:18	HLA-B	carbamazepine	Toxicity	Stevens-Johnson Syndrome	false
+1451240880	3	HLA-B*15:02	HLA-B	dapsone	Toxicity	Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome	false
+1449156051	3	HLA-B*67:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997013	3	HLA-B*15:19	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1184997142	3	HLA-B*58:01	HLA-B	lamotrigine	Toxicity	Severe Cutaneous Adverse Reactions	false
+1296598640	3	HLA-B*13:01	HLA-B	sulfasalazine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms	false
+1184997019	3	HLA-B*15:27	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1184996891	3	HLA-B*13:01	HLA-B	trichloroethylene	Toxicity	Drug Hypersensitivity	false
+1449156061	3	HLA-B*78:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1296598646	3	HLA-B*15:05	HLA-B	sulfasalazine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms	false
+1447949171	3	HLA-B*15:13	HLA-B	phenytoin	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1448260752	3	HLA-B*51:01	HLA-B	clindamycin	Toxicity		false
+1183693390	3	HLA-B*13:01	HLA-B	phenytoin	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997092	3	HLA-B*44:02	HLA-B	interferon alfa-2a, recombinant; ribavirin	Efficacy	Hepatitis C virus infection	false
+1448264343	3	HLA-B*15:01	HLA-B	oxcarbazepine	Toxicity	Epilepsy	false
+1449003926	3	rs1071816	HLA-B	Antithyroid Preparations	Toxicity	Agranulocytosis	false
+1448260762	3	HLA-B*15:27	HLA-B	clindamycin	Toxicity		false
+1449156144	3	HLA-B*15:27	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1451431120	3	HLA-B*15:21	HLA-B	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997106	3	HLA-B*48:04	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1449156149	3	HLA-B*15:32	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1448264329	3	HLA-B*40:02	HLA-B	oxcarbazepine	Toxicity	Epilepsy	false
+1449156157	3	HLA-B*15:35	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1444666950	3	HLA-B*51:01	HLA-B	carbamazepine	Toxicity	Drug Hypersensitivity	false
+1183693395	3	HLA-B*58:01	HLA-B	antiepileptics	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1448605577	3	HLA-B*35:02	HLA-B	minocycline	Toxicity	Drug-induced liver injury	false
+1448525750	3	HLA-B*38:01	HLA-B	lamotrigine	Toxicity	Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449155843	3	HLA-B*54:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156099	3	HLA-B*39:09	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449155848	3	HLA-B*55:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997195	3	HLA-B*59:01	HLA-B	acetazolamide	Toxicity	Stevens-Johnson Syndrome	false
+1184997066	3	HLA-B*38:01	HLA-B	peginterferon alfa-2a; peginterferon alfa-2b; ribavirin	Efficacy	Hepatitis C virus infection	false
+1449156107	3	HLA-B*57:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449155853	3	HLA-B*55:02	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997201	3	HLA-B*59:01	HLA-B	carbamazepine	Toxicity	Stevens-Johnson Syndrome	false
+1449156112	3	HLA-B*15:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997072	3	HLA-B*38:02	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
+1449003951	3	HLA-B*27:05	HLA-B	Antithyroid Preparations	Toxicity	Agranulocytosis	false
+1449155858	3	HLA-B*56:01	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449170068	3	HLA-B*44:03	HLA-B	lamotrigine	Toxicity	Maculopapular Exanthema	false
+1449003946	3	HLA-B*08:01	HLA-B	Antithyroid Preparations	Toxicity	Agranulocytosis	false
+1449156117	3	HLA-B*15:12	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449155863	3	HLA-B*56:06	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449156122	3	HLA-B*15:24	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997213	3	HLA-B*15:18; HLA-B*40:01	HLA-B	oxcarbazepine	Toxicity	Stevens-Johnson Syndrome	true
+1183701234	3	HLA-B*51:01	HLA-B	phenobarbital	Toxicity	Stevens-Johnson Syndrome	false
+1449156127	3	HLA-B*15:25	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1451637381	3	rs115200108		penicillin v	Toxicity	adverse events	false
+1451637360	3	rs115200108		penicillin g	Toxicity	adverse events	false
+1449156076	4	HLA-B*38:02	HLA-B	nevirapine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1184997136	4	HLA-B*58:01	HLA-B	carbamazepine	Toxicity	Drug Reaction with Eosinophilia and Systemic Symptoms; Maculopapular Exanthema; Severe Cutaneous Adverse Reactions; Stevens-Johnson Syndrome; Toxic Epidermal Necrolysis	false
+1449190656	4	HLA-B*15:02	HLA-B	oxcarbazepine	Toxicity	Maculopapular Exanthema	false
