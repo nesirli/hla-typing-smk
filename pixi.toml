@@ -62,6 +62,7 @@ dev      = { features = ["dev"], solve-group = "default" }
 [tasks]
 dry-run   = "snakemake --profile profiles/ci -n"
 test      = "snakemake --profile profiles/test --cores all"
+test-full = "snakemake --profile profiles/test --cores all --config run_hlahd=True"
 ci        = "snakemake --profile profiles/ci --cores all"
 validate  = "snakemake --profile profiles/validate --cores all"
 lint      = "snakemake --lint"

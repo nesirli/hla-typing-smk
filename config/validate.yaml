@@ -1,1 +1,2 @@
 samples: config/samples.validate.tsv
+run_hlahd: true
