@@ -44,7 +44,7 @@ pixi run dry-run
 pixi run test          # OptiType path only; ~10 min, no registration needed
 ```
 
-The test profile runs on MHC-region BAM slices for 3 samples and exercises extraction → OptiType → CPIC flags end to end using only conda-installable tools. It is what CI runs.
+`pixi run ci` runs the OptiType path end to end on `CI01`, a 20,000-pair HLA-enriched sample (see [Data sources](#data-sources)); it is what CI runs. `pixi run test` runs the same path on the full NA06985 exome, downloaded from ENA.
 
 HLA-HD requires a registration-gated download and cannot be bundled. Once installed (see below), the full path runs with:
 
@@ -136,14 +136,55 @@ Two consequences this workflow reports rather than hides:
 
 ---
 
+## Data sources
+
+### CI data (`data/ci/`)
+
+`CI01` is 20,000 read pairs of HLA-enriched reads from 1000 Genomes sample NA06985 (exome, ENA run SRR709972). It exists to check that the pipeline runs end to end in a few minutes. It is never used for benchmarking.
+
+To rebuild it:
+
+1. Run quality trimming and HLA read filtering on NA06985 with the test profile:
+
+   ```bash
+   pixi run snakemake --profile profiles/test --cores all \
+       results/hla_reads/NA06985_R1.fastq.gz results/hla_reads/NA06985_R2.fastq.gz
+   ```
+
+2. Subsample 20,000 pairs with [seqtk](https://github.com/lh3/seqtk) (not in the pixi environments: `pixi global install -c conda-forge -c bioconda seqtk`). Both mates use the same seed, so pairs stay in sync; `gzip -n` leaves out the timestamp, so a rebuild gives identical files.
+
+   ```bash
+   seqtk sample -s 42 results/hla_reads/NA06985_R1.fastq.gz 20000 | gzip -n > data/ci/CI01_R1.fastq.gz
+   seqtk sample -s 42 results/hla_reads/NA06985_R2.fastq.gz 20000 | gzip -n > data/ci/CI01_R2.fastq.gz
+   ```
+
+### Pharmacogenomic annotations (`data/clinpgx/`)
+
+`hla_summary_annotations.tsv` holds the [ClinPGx](https://www.clinpgx.org) (formerly PharmGKB) clinical annotations for HLA-A and HLA-B, downloaded 2026-12-14.
+
+To rebuild it:
+
+1. On clinpgx.org, open the HLA-A gene page, go to *Clinical Annotations* and download the table (`clinpgx-summary-annotations.tsv`). Repeat for HLA-B.
+2. Merge the two exports, keeping one header line:
+
+   ```bash
+   awk 'NR==1 || FNR>1' hla_a.tsv hla_b.tsv > data/clinpgx/hla_summary_annotations.tsv
+   ```
+
+3. Update the download date in this section.
+
+Only annotations at the evidence levels listed in `pgx.levels` raise a flag. The default is `1A`: the allele–drug pair is backed by a prescribing guideline (CPIC, DPWG or other) or a drug label.
+
+---
+
 ## Outputs
 
 | Path | Contents |
 |---|---|
-| `results/typing/{sample}/optitype.tsv` | class I calls, 2-field |
+| `results/typing/{sample}/optitype_result.tsv` | class I calls, 2-field |
 | `results/typing/{sample}/hlahd.txt` | class I + II calls, up to 3-field |
 | `results/concordance/per_locus.tsv` | agreement, disagreement, not-callable |
-| `results/pgx/{sample}_flags.tsv` | matched CPIC risk alleles |
+| `results/pgx/{sample}_flags.tsv` | matched ClinPGx clinical annotations |
 | `results/benchmark/accuracy.tsv` | per-locus accuracy vs truth |
 | `results/report.html` | Quarto report |
 
@@ -174,19 +215,22 @@ This repo uses field terminology (2-field, 3-field) rather than the pre-2010 dig
 
 ## Pharmacogenomic flags
 
-Called alleles are matched against a curated CPIC/DPWG actionable risk-allele table:
+Called alleles are matched against ClinPGx clinical annotations at the evidence levels listed in `pgx.levels` (default `1A`; see [Data sources](#data-sources)). In the 2026-12-14 export, these are the level 1A annotations:
 
-| Allele | Drug(s) | Reaction |
-|---|---|---|
-| HLA-B\*57:01 | abacavir, flucloxacillin | hypersensitivity syndrome |
-| HLA-B\*15:02 | carbamazepine, oxcarbazepine, lamotrigine, phenytoin | SJS/TEN |
-| HLA-A\*31:01 | carbamazepine | DRESS, SJS/TEN |
-| HLA-B\*58:01 | allopurinol | SJS/TEN, DRESS |
-| HLA-B\*15:11 | carbamazepine | SJS/TEN |
+| Allele | Drug | Phenotype | ClinPGx ID |
+|---|---|---|---|
+| HLA-B\*57:01 | abacavir | hypersensitivity | 981419257 |
+| HLA-B\*57:01 | flucloxacillin | drug-induced liver injury | 1184996860 |
+| HLA-B\*15:02, HLA-B\*15:11 | carbamazepine | SJS/TEN, DRESS, MPE | 981419263 |
+| HLA-B\*15:02 | oxcarbazepine | SJS | 1184996903 |
+| HLA-B\*15:02 | phenytoin | SJS/TEN, DRESS | 981419266 |
+| HLA-B\*15:02 | lamotrigine | SJS/TEN | 1447676595 |
+| HLA-B\*58:01 | allopurinol | SJS/TEN, DRESS | 981419260 |
+| HLA-A\*31:01 | carbamazepine | SJS/TEN, DRESS, MPE | 1183701224 |
 
-Matching is **allele-group aware, not string equality.** Carbamazepine SJS/TEN risk extends to other B75-serotype alleles including B\*15:21 and B\*15:08, and possibly B\*15:30 and B\*15:31, so the table carries group membership and the matcher resolves it.
+Matching is exact at 2-field resolution. When one annotation lists several alleles, as the carbamazepine annotation does for B\*15:02 and B\*15:11, each is matched. Alleles that ClinPGx annotates only at lower evidence levels (for example B\*15:21 with carbamazepine, level 3) are not flagged unless that level is added to `pgx.levels`.
 
-Flag output includes test characteristics, because they vary by orders of magnitude across these pairs and a flag is not a contraindication. B\*57:01 reaches near-100% sensitivity for immunologically confirmed abacavir hypersensitivity with a positive predictive value around 50%; B\*15:02 for lamotrigine-induced SJS/TEN has been reported between 0% and 33% sensitivity, and PPV is low for every pair except B\*57:01.
+`results/pgx/{sample}_flags.tsv` has one row per matched annotation, with the ClinPGx columns unchanged. An empty table (header only) means no flagged allele was called. A flag marks a documented association; it is not a contraindication.
 
 ---
 
