@@ -11,8 +11,13 @@ pgx:
 run_hlahd: false   # needs the manual HLA-HD install (see README); on in validate and test-full
 hlahd:
   dir: resources/hlahd.1.7.1
-  gene_split: HLA_gene.split.3.50.0.txt   # newest split file shipped with 1.7.1
+  # Newest split file shipped with 1.7.1. Its per-gene exon counts match the 3.66.0
+  # dictionary; recheck them whenever imgt_release changes.
+  gene_split: HLA_gene.split.3.50.0.txt
   min_length: 100   # HLA-HD -m: shortest read kept (reads here are 101 bp)
+  dict: "resources/hlahd_dictionary"
+  bin_dir: "bin"   # hlahd.sh calls its helper programs from here by name
+  freq_data: "freq_data"
 
 # Raw exome FASTQs on ENA (one paired-end run per sample)
 fastq:

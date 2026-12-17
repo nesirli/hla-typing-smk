@@ -1,11 +1,3 @@
-HLA_FASTA = "resources/hla/hla_gen.fasta"
-HLA_INDEX = "resources/hla/hla_gen"
-HLA_INDEX_FILES = multiext(
-    HLA_INDEX, ".1.bt2", ".2.bt2", ".3.bt2", ".4.bt2", ".rev.1.bt2", ".rev.2.bt2"
-)
-HLAHD_DICT = "resources/hlahd_dictionary"
-
-
 rule download_hla_ref:
     output:
         HLA_FASTA,
@@ -32,16 +24,14 @@ rule bowtie2_index:
     params:
         prefix=HLA_INDEX,
     shell:
-        "bowtie2-build --threads {threads} {input} {params.prefix} > {log} 2>&1"
-
-
-def fastq_url(wildcards):
-    run = config["fastq"][wildcards.sample]["run"]
-    return f"https://ftp.sra.ebi.ac.uk/vol1/fastq/{run[:6]}/{run}/{run}_{wildcards.read}.fastq.gz"
-
-
-def fastq_md5(wildcards):
-    return config["fastq"][wildcards.sample]["md5"][int(wildcards.read) - 1]
+        """
+        (
+            bowtie2-build \
+                --threads {threads} \
+                {input} \
+                {params.prefix}
+        ) >{log} 2>&1
+        """
 
 
 # Downloads to .part so an interrupted run resumes instead of starting over
