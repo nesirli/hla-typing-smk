@@ -31,4 +31,8 @@ rule all:
         ),
         expand("results/typing/{sample}/optitype_result.tsv", sample=SAMPLES),
         expand("results/pgx/{sample}_flags.tsv", sample=SAMPLES),
+        expand(
+            "results/typing/hlahd/{sample}/result/{sample}_final.result.txt",
+            sample=SAMPLES if config["run_hlahd"] else [],
+        ),
         # "results/benchmark/accuracy.tsv",
